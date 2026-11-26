@@ -1,0 +1,5 @@
+# Optional ANPR / Camera OCR packages
+opencv-python>=4.9.0
+pytesseract>=0.3.10
+# Optional deep-learning OCR (alternative to Tesseract):
+# easyocr>=1.7.1

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weighbridge-auto-logger"
+version = "1.0.0"
+description = "Automated industrial weighbridge data logger with Excel automation, PDF slips, ANPR, and fraud detection."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

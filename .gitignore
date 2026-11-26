@@ -1,0 +1,64 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / JS (if any tooling added)
+node_modules/
+
+# Build, Packaging & Distribution Artifacts
+build/
+dist/
+*.spec.bak
+*.exe
+*.msi
+*.zip
+
+# Local Runtime Data, Databases, Spreadsheets & Logs
+data/
+logs/
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xlsm
+*.xls
+*.log
+
+# Secrets & Environment Files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+
+# Large Model, Video, Audio & Media Files (>50 MB / generated media)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+*.tflite
+*.safetensors
+*.bin
+*.mp4
+*.avi
+*.mov
+*.mkv
+samples/sample_photos/
